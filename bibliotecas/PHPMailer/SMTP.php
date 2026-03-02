@@ -1,4 +1,12 @@
 <?php
+// Before
+$mail->isSMTP();
+$mail->Host = 'smtp.example.com';//
+// Use SMTP protocol for sending email
+$mail->isSMTP();
+
+// Set SMTP server hostname
+$mail->Host = 'smtp.example.com';
 
 /**
  * PHPMailer RFC821 SMTP email transport class.
